@@ -1,6 +1,6 @@
 import React, { useState, useMemo, useEffect, useRef, useCallback } from "react";
 import { Link } from "react-router-dom";
-import "./techBlog.css";
+import "./techblog.css";
 
 const articles = [
   {
