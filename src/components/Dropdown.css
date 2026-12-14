@@ -1,0 +1,13 @@
+.dropdown {
+  padding: 12px 15px;
+  border: 1px solid #DCC4CA;
+  border-radius: 9px;
+  background: white;
+  color: #67434F;
+  cursor: pointer;
+  outline: none;
+}
+
+.dropdown:focus {
+  border-color: #95616F;
+}

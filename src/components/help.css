@@ -1,0 +1,270 @@
+.help-page {
+  --bg: #BFA1AB;
+  --card: #E8D9DD;
+  --pink: #B78391;
+  --dark: #67434F;
+  --text: #38252D;
+
+  min-height: 100vh;
+  background: linear-gradient(135deg, #BFA1AB, #DCC4CA);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+.help-page * {
+  box-sizing: border-box;
+}
+
+.help-page a {
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: bold;
+}
+
+.levelix-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: rgba(232, 217, 221, 0.96);
+  border-bottom: 1px solid #B18A96;
+}
+
+.levelix-logo {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.nav-actions {
+  display: flex;
+  gap: 25px;
+}
+
+.mobile-menu-button {
+  display: none;
+}
+
+.mobile-menu {
+  display: none;
+}
+
+.help-hero {
+  padding: 95px 20px;
+  text-align: center;
+}
+
+.help-tag {
+  display: inline-block;
+  padding: 10px 18px;
+  background: var(--card);
+  border-radius: 30px;
+  letter-spacing: 2px;
+  color: var(--dark);
+}
+
+.help-hero h1 {
+  font-size: clamp(40px, 6vw, 65px);
+  margin: 20px 0;
+}
+
+.help-hero h1 span {
+  color: var(--dark);
+}
+
+.help-hero p {
+  line-height: 1.8;
+}
+
+.help-search {
+  width: 500px;
+  max-width: 90%;
+  padding: 16px;
+  margin-top: 20px;
+  border: 1px solid #B18A96;
+  border-radius: 12px;
+  background: #F0E2E5;
+  outline-color: var(--dark);
+}
+
+.help-section,
+.help-faq {
+  padding: 65px 8%;
+  text-align: center;
+}
+
+.help-section h2,
+.help-faq h2 {
+  font-size: 34px;
+}
+
+.help-gray {
+  color: #654D56;
+  line-height: 1.7;
+}
+
+.help-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.help-card,
+.help-question,
+.testing-note {
+  padding: 25px;
+  background: var(--card);
+  border: 1px solid #B18A96;
+  border-radius: 20px;
+  text-align: left;
+  box-shadow: 0 8px 20px #67434F15;
+  transition: 0.3s;
+}
+
+.help-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px #67434F30;
+}
+
+.help-icon {
+  font-size: 35px;
+}
+
+.help-card p {
+  color: #654D56;
+  line-height: 1.7;
+}
+
+.help-button,
+.save-button {
+  padding: 11px 16px;
+  border: none;
+  border-radius: 10px;
+  background: var(--dark);
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+  font-weight: bold;
+}
+
+.help-button:hover,
+.save-button:hover {
+  background: #95616F;
+}
+
+.help-faq {
+  background: #DCC4CA;
+}
+
+.help-questions {
+  max-width: 750px;
+  margin: 35px auto;
+}
+
+.help-question {
+  margin-bottom: 12px;
+}
+
+.help-question button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--dark);
+  cursor: pointer;
+}
+
+.help-question p {
+  color: #654D56;
+  line-height: 1.7;
+}
+
+.testing-note {
+  max-width: 650px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+.help-support {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 55px 8%;
+  padding: 35px;
+  background: linear-gradient(135deg, #E8D9DD, #DCC4CA);
+  border-radius: 20px;
+}
+
+.support-form {
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 30px;
+  background: var(--card);
+  border-radius: 20px;
+  display: grid;
+  gap: 15px;
+}
+
+.support-form input,
+.support-form textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #B18A96;
+  border-radius: 10px;
+  background: #F8F0F2;
+  font-family: inherit;
+}
+
+.help-footer {
+  padding: 30px;
+  text-align: center;
+  background: var(--card);
+}
+
+.help-footer div {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 18px;
+}
+
+@media (max-width: 700px) {
+  .nav-actions {
+    display: none;
+  }
+
+  .mobile-menu-button {
+    display: block;
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    color: var(--dark);
+  }
+
+  .mobile-menu {
+    display: grid;
+    gap: 15px;
+    padding: 20px;
+    background: var(--card);
+  }
+
+  .help-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .help-support {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .help-section,
+  .help-faq {
+    padding: 45px 20px;
+  }
+}

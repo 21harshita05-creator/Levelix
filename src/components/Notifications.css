@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+}
+
+.notification-page {
+  min-height: 100vh;
+  padding: 25px;
+  background: #BFA1AB;
+  color: #38252D;
+  font-family: Arial, sans-serif;
+}
+
+.notification-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 30px;
+  background: #E8D9DD;
+  border-radius: 15px;
+}
+
+.notification-nav h2 {
+  color: #67434F;
+}
+
+.notification-nav a {
+  color: #67434F;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.notification-header {
+  text-align: center;
+  padding: 40px 10px;
+}
+
+.notification-header h1 {
+  color: #67434F;
+  font-size: 36px;
+}
+
+.notification-header p {
+  color: #654D56;
+}
+
+/* CSS Grid added */
+.notification-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+
+  max-width: 750px;
+  margin: auto;
+  padding: 30px;
+  background: #E8D9DD;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px #67434F20;
+}
+
+.notification-card h2,
+.notification-count,
+.notification-status,
+.toast {
+  grid-column: 1 / -1;
+}
+
+/* CSS Grid added */
+.notification-box {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+
+  padding: 18px;
+  margin-top: 5px;
+  background: #F0E2E5;
+  border-radius: 12px;
+}
+
+.notification-box h3 {
+  color: #67434F;
+  overflow-wrap: anywhere;
+}
+
+.notification-box p {
+  color: #654D56;
+  line-height: 1.6;
+}
+
+.notification-box button,
+.notification-status button {
+  align-self: flex-start;
+  padding: 10px 15px;
+  background: #67434F;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.notification-box button:hover,
+.notification-status button:hover {
+  background: #95616F;
+}
+
+.notification-status {
+  padding: 15px;
+  margin-top: 15px;
+  background: #F0E2E5;
+  border-radius: 10px;
+  color: #67434F;
+}
+
+.toast {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+  padding: 15px;
+  background: #67434F;
+  color: white;
+  border-radius: 10px;
+}
+
+.toast button {
+  border: none;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.notification-page footer {
+  padding: 30px;
+  text-align: center;
+  color: #67434F;
+}
+
+@media (max-width: 600px) {
+  .notification-page {
+    padding: 15px;
+  }
+
+  .notification-nav {
+    padding: 15px;
+  }
+
+  .notification-card {
+    padding: 18px;
+  }
+
+  .notification-header h1 {
+    font-size: 28px;
+  }
+}

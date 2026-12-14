@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+.feedback-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f3dce5, #bfa1ab, #e8d9dd);
+  font-family: Arial, sans-serif;
+  color: #67434f;
+}
+
+.feedback-header {
+  text-align: center;
+  margin: 20px 0 35px;
+}
+
+.feedback-header span {
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.feedback-header h1 {
+  font-size: 38px;
+  margin: 12px;
+}
+
+.feedback-header p {
+  color: #765c66;
+}
+
+.feedback-card {
+  width: 100%;
+  max-width: 450px;
+  margin: auto;
+  padding: 35px;
+  background: #fff8fa;
+  border-radius: 22px;
+  box-shadow: 0 12px 35px #67434f30;
+}
+
+.feedback-card h2 {
+  margin-bottom: 8px;
+}
+
+.subtext {
+  color: #987783;
+  margin-bottom: 25px;
+}
+
+.feedback-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.feedback-card label {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.feedback-card input,
+.feedback-card select,
+.feedback-card textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dfbdc9;
+  border-radius: 10px;
+  background: #fff;
+  outline: none;
+  font: inherit;
+}
+
+.feedback-card input:focus,
+.feedback-card select:focus,
+.feedback-card textarea:focus {
+  border-color: #956477;
+}
+
+.feedback-card textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.character-count {
+  text-align: right;
+  color: #987783;
+  font-size: 13px;
+  margin: 0;
+}
+
+.feedback-card button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #795365;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.feedback-card button:hover {
+  background: #593a4a;
+}
+
+.feedback-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.feedback-message {
+  margin-top: 20px;
+  padding: 13px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.feedback-message.error {
+  background: #f8dfe1;
+  color: #8b2635;
+}
+
+.feedback-message.success {
+  background: #e4f3e6;
+  color: #28643a;
+}
+
+.feedback-footer {
+  text-align: center;
+  margin-top: 35px;
+  color: #67434f;
+}
+
+@media (max-width: 500px) {
+  .feedback-page {
+    padding: 25px 15px;
+  }
+
+  .feedback-header h1 {
+    font-size: 28px;
+  }
+
+  .feedback-card {
+    padding: 22px;
+  }
+}

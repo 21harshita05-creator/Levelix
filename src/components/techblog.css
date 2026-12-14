@@ -1,0 +1,250 @@
+.techblog {
+  --bg: #BFA1AB;
+  --card: #E8D9DD;
+  --rose: #B78391;
+  --dark: #67434F;
+  --text: #38252D;
+
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+.techblog * {
+  box-sizing: border-box;
+}
+
+.techblog nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background: rgba(232, 217, 221, 0.97);
+  border-bottom: 1px solid #B18A96;
+}
+
+.techblog nav h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.techblog nav span,
+.techblog header span,
+.techblog section span {
+  color: var(--dark);
+}
+
+.techblog nav div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.techblog a {
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: bold;
+}
+
+.techblog header {
+  padding: 100px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #BFA1AB, #E8D9DD);
+}
+
+.tag {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 30px;
+  background: var(--card);
+  color: var(--dark);
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.techblog header h1 {
+  font-size: clamp(40px, 6vw, 68px);
+  line-height: 1.1;
+}
+
+.techblog header h1 span {
+  color: var(--dark);
+}
+
+.techblog header > p:not(.tag) {
+  color: #654D56;
+  line-height: 1.8;
+}
+
+.blog-button,
+.techblog button {
+  display: inline-block;
+  padding: 12px 18px;
+  background: var(--dark);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.blog-button:hover,
+.techblog button:hover {
+  background: #95616F;
+}
+
+.techblog section {
+  padding: 65px 7%;
+  text-align: center;
+}
+
+.techblog section h2 {
+  font-size: clamp(28px, 4vw, 40px);
+}
+
+.techblog section > p {
+  color: #654D56;
+  line-height: 1.7;
+}
+
+.dashboard {
+  background: #DCC4CA;
+}
+
+.dashboard-grid,
+.blog-grid,
+.production-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.dashboard-card,
+.blog-grid article,
+.production-grid > div {
+  padding: 25px;
+  text-align: left;
+  background: var(--card);
+  border: 1px solid #B18A96;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px #67434F15;
+  transition: 0.3s;
+}
+
+.dashboard-card:hover,
+.blog-grid article:hover,
+.production-grid > div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px #67434F25;
+}
+
+.dashboard-card h2 {
+  color: var(--dark);
+}
+
+.blog-search {
+  width: 500px;
+  max-width: 100%;
+  padding: 14px;
+  margin: 20px 0;
+  background: #F0E2E5;
+  border: 1px solid #B18A96;
+  border-radius: 10px;
+}
+
+.blog-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.blog-icon {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.blog-grid small {
+  color: var(--dark);
+  font-weight: bold;
+}
+
+.blog-grid article p,
+.production-grid p {
+  color: #654D56;
+  line-height: 1.7;
+}
+
+.blog-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.production-section {
+  background: linear-gradient(135deg, #DCC4CA, #BFA1AB);
+}
+
+.production-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.env-note {
+  margin-top: 25px;
+  font-weight: bold;
+}
+
+.newsletter {
+  background: linear-gradient(135deg, #DCC4CA, #BFA1AB);
+}
+
+.newsletter form {
+  display: flex;
+  gap: 10px;
+  max-width: 550px;
+  margin: 30px auto;
+}
+
+.newsletter input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #B18A96;
+  border-radius: 10px;
+  background: #F0E2E5;
+}
+
+.techblog footer {
+  padding: 35px;
+  background: var(--card);
+  text-align: center;
+}
+
+.techblog footer p {
+  color: #654D56;
+}
+
+@media (max-width: 750px) {
+  .techblog nav {
+    flex-wrap: wrap;
+  }
+
+  .techblog nav div {
+    gap: 10px;
+  }
+
+  .dashboard-grid,
+  .blog-grid,
+  .production-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter form {
+    flex-direction: column;
+  }
+}

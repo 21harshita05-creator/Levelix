@@ -1,0 +1,387 @@
+.privacy-page {
+  --bg: #BFA1AB;
+  --card: #E8D9DD;
+  --dark: #67434F;
+  --text: #38252D;
+
+  min-height: 100vh;
+  background: linear-gradient(135deg, #BFA1AB, #DCC4CA);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+.privacy-page * {
+  box-sizing: border-box;
+}
+
+.privacy-page a {
+  color: var(--dark);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.privacy-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: #E8D9DD;
+}
+
+.privacy-logo {
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.privacy-nav div {
+  display: flex;
+  gap: 25px;
+}
+
+.privacy-header {
+  margin: 25px auto;
+  max-width: 1150px;
+  padding: 65px 20px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #67434F, #95616F, #B78391);
+  border-radius: 25px;
+}
+
+.privacy-lock {
+  font-size: 40px;
+}
+
+.privacy-header h1 {
+  font-size: clamp(35px, 5vw, 55px);
+}
+
+.privacy-header p {
+  line-height: 1.8;
+}
+
+.privacy-container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 20px;
+}
+
+.privacy-intro,
+.privacy-card,
+.privacy-question,
+.privacy-form {
+  background: var(--card);
+  border: 1px solid #B18A96;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px #67434F15;
+}
+
+.privacy-intro {
+  padding: 28px;
+}
+
+.privacy-intro p,
+.privacy-card p {
+  color: #654D56;
+  line-height: 1.8;
+}
+
+.privacy-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.privacy-card {
+  padding: 25px;
+  transition: 0.3s;
+}
+
+.privacy-card:hover {
+  transform: translateY(-5px);
+}
+
+.privacy-card span {
+  font-size: 30px;
+}
+
+.privacy-details {
+  margin-top: 50px;
+}
+
+.privacy-details input {
+  width: 100%;
+  padding: 15px;
+  margin: 15px 0;
+  background: #F8F0F2;
+  border: 1px solid #B18A96;
+  border-radius: 12px;
+}
+
+.privacy-question {
+  margin: 12px 0;
+  overflow: hidden;
+}
+
+.privacy-question > button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--dark);
+  cursor: pointer;
+}
+
+.privacy-answer {
+  padding: 0 20px 20px;
+  color: #654D56;
+  line-height: 1.8;
+}
+
+.privacy-answer button,
+.performance-section button,
+.privacy-contact button,
+.privacy-form button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: var(--dark);
+  color: white;
+  cursor: pointer;
+}
+
+.performance-section {
+  margin-top: 60px;
+  padding: 35px;
+  text-align: center;
+  background: rgba(232, 217, 221, 0.5);
+  border-radius: 20px;
+}
+
+.privacy-tag {
+  color: var(--dark);
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.privacy-contact {
+  margin-top: 40px;
+  padding: 35px;
+  background: linear-gradient(135deg, #67434F, #95616F);
+  color: white;
+  border-radius: 20px;
+}
+
+.privacy-contact button {
+  background: #E8D9DD;
+  color: var(--dark);
+}
+
+.privacy-form {
+  margin: 25px 0;
+  padding: 25px;
+  display: grid;
+  gap: 15px;
+}
+
+.privacy-form input,
+.privacy-form textarea {
+  padding: 14px;
+  border: 1px solid #B18A96;
+  border-radius: 10px;
+  background: #F8F0F2;
+  font-family: inherit;
+}
+
+.privacy-footer {
+  margin-top: 60px;
+  padding: 30px;
+  background: var(--card);
+  text-align: center;
+}
+
+@media (max-width: 650px) {
+  .privacy-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .privacy-nav div {
+    gap: 10px;
+    font-size: 12px;
+  }
+
+  .privacy-header {
+    margin: 15px;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.privacy-page {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.levelix-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: #E8D9DD;
+}
+
+.levelix-logo img {
+  width: 40px;
+  vertical-align: middle;
+}
+
+.nav-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.levelix-btn {
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: #67434F;
+  color: white !important;
+}
+
+.intro-card,
+.info-card {
+  background: #E8D9DD;
+  border: 1px solid #B18A96;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 24px #67434F15;
+}
+
+.updated {
+  font-size: 13px;
+  color: #67434F;
+}
+
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.card-icon {
+  font-size: 30px;
+}
+
+.details {
+  margin-top: 45px;
+}
+
+.privacy-search {
+  width: 100%;
+  padding: 15px;
+  margin: 15px 0;
+  border: 1px solid #B18A96;
+  border-radius: 12px;
+  background: #F8F0F2;
+}
+
+.privacy-section {
+  margin: 12px 0;
+  background: #E8D9DD;
+  border: 1px solid #B18A96;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.section-button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 18px;
+  border: none;
+  background: transparent;
+  color: #67434F;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.section-text {
+  padding: 0 20px 20px;
+  color: #654D56;
+  line-height: 1.7;
+}
+
+.save-section-button,
+.contact-button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #67434F;
+  color: white;
+  cursor: pointer;
+}
+
+.contact-card {
+  margin-top: 40px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  background: linear-gradient(135deg, #67434F, #95616F);
+  color: white;
+  border-radius: 20px;
+}
+
+.privacy-contact-form {
+  margin: 25px 0;
+  padding: 25px;
+  display: grid;
+  gap: 15px;
+  background: #E8D9DD;
+  border-radius: 18px;
+}
+
+.privacy-contact-form input,
+.privacy-contact-form textarea {
+  padding: 14px;
+  border: 1px solid #B18A96;
+  border-radius: 10px;
+  background: #F8F0F2;
+  font-family: inherit;
+}
+
+.privacy-footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 15px;
+}
+
+@media (max-width: 650px) {
+  .info-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .levelix-navbar {
+    padding: 15px;
+  }
+}

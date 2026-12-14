@@ -1,0 +1,19 @@
+.tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tabs button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 9px;
+  background: #E8D9DD;
+  color: #67434F;
+  cursor: pointer;
+}
+
+.tabs button.active-tab {
+  background: #95616F;
+  color: white;
+}

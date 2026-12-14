@@ -1,0 +1,103 @@
+
+.course-details-page {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  color: #67434F;
+}
+
+.back-btn {
+  width: fit-content;
+  border: none;
+  background: transparent;
+  color: #95616F;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.course-details-header {
+  padding: 30px;
+  background: #E8D9DD;
+  border-radius: 18px;
+}
+
+.course-details-header h1 {
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.course-details-header p {
+  color: #795864;
+}
+
+.course-information {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.course-information span {
+  padding: 8px 14px;
+  background: #DCC4CA;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.details-progress {
+  width: 100%;
+  height: 9px;
+  background: #DCC4CA;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.details-progress-fill {
+  height: 100%;
+  background: #95616F;
+  border-radius: 20px;
+  transition: width 0.3s;
+}
+
+.course-lessons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.details-lesson {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  background: white;
+  border: 1px solid #E8D9DD;
+  border-radius: 12px;
+}
+
+.details-lesson p {
+  color: #95616F;
+  font-size: 14px;
+}
+
+.details-lesson button {
+  padding: 10px 15px;
+  background: #95616F;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.details-lesson button:disabled {
+  background: #B78391;
+  cursor: default;
+}
+
+@media (max-width: 600px) {
+  .details-lesson {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
